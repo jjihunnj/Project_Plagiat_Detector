@@ -1,0 +1,29 @@
+=== PLAGIARISM & SIMILARITY REPORT ===
+Document A: doc_a.txt (13 words)
+Document B: doc_b.txt (13 words)
+
+--- SIMILARITY METRICS ---
+Unique Word Similarity (Jaccard):   73.33% (11 / 15 unique words)
+3-Gram Phrase Similarity (Jaccard): 37.50% (6 / 16 phrases)
+Overall Risk Verdict:               MODERATE SIMILARITY
+
+--- MATCHED PHRASES (3-GRAMS) ---
+1. "cool breeze is"
+2. "breeze is blowing"
+3. "through the tall"
+4. "the tall green"
+5. "tall green forest"
+6. "green forest trees"
+
+--- SHARED KEYWORDS (TOP FREQUENCY) ---
+- a (A: 1, B: 1)
+- cool (A: 1, B: 1)
+- breeze (A: 1, B: 1)
+- is (A: 1, B: 1)
+- blowing (A: 1, B: 1)
+- through (A: 1, B: 1)
+- the (A: 1, B: 1)
+- tall (A: 1, B: 1)
+- green (A: 1, B: 1)
+- forest (A: 1, B: 1)
+- trees (A: 1, B: 1)

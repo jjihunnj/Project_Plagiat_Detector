@@ -1,0 +1,18 @@
+=== PLAGIARISM & SIMILARITY REPORT ===
+Document A: doc_a.txt (13 words)
+Document B: doc_b.txt (13 words)
+
+--- SIMILARITY METRICS ---
+Unique Word Similarity (Jaccard):   19.05% (4 / 21 unique words)
+3-Gram Phrase Similarity (Jaccard): 10.00% (2 / 20 phrases)
+Overall Risk Verdict:               LOW SIMILARITY
+
+--- MATCHED PHRASES (3-GRAMS) ---
+1. "i always like"
+2. "always like to"
+
+--- SHARED KEYWORDS (TOP FREQUENCY) ---
+- i (A: 1, B: 1)
+- always (A: 1, B: 1)
+- like (A: 1, B: 1)
+- to (A: 2, B: 1)

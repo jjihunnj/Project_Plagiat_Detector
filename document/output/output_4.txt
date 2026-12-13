@@ -1,0 +1,24 @@
+=== PLAGIARISM & SIMILARITY REPORT ===
+Document A: doc_a.txt (13 words)
+Document B: doc_b.txt (13 words)
+
+--- SIMILARITY METRICS ---
+Unique Word Similarity (Jaccard):   52.94% (9 / 17 unique words)
+3-Gram Phrase Similarity (Jaccard): 15.79% (3 / 19 phrases)
+Overall Risk Verdict:               LOW SIMILARITY
+
+--- MATCHED PHRASES (3-GRAMS) ---
+1. "every single day"
+2. "single day he"
+3. "new words in"
+
+--- SHARED KEYWORDS (TOP FREQUENCY) ---
+- every (A: 1, B: 1)
+- single (A: 1, B: 1)
+- day (A: 1, B: 1)
+- he (A: 1, B: 1)
+- a (A: 1, B: 1)
+- new (A: 1, B: 1)
+- words (A: 1, B: 1)
+- in (A: 1, B: 1)
+- english (A: 1, B: 1)
