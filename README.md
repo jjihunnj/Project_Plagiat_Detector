@@ -1,6 +1,7 @@
 # Детектор плагиата и анализатор сходства текстов (Plagiarism & Similarity Detector)
 
 Сыллка на видео: https://docs.google.com/videos/d/1MC58YLxzxGx5R7bICIXoY3SnBzVDxdsWh6FRUAf7Fxc/play?usp=sharing
+Сыллка на презинтацию: https://docs.google.com/presentation/d/1Ehvl8-I2zmciKIGMPx67EBTurxoNgMVEg7-_zi2_cik/edit?usp=sharing
 
 Консольное приложение на языке Java, предназначенное для автоматического сравнения двух текстовых документов, выявления заимствований на уровне отдельных слов и фраз (3-грамм), а также оценки риска плагиата с использованием коэффициента Жаккара.
 
